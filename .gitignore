@@ -1,0 +1,10 @@
+# Generated search index (rebuild with: python scripts/build_qa_index.py)
+qa_index.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
